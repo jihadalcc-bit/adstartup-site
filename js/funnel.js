@@ -12,7 +12,7 @@
     // GCC number = the one connected to the Mojeeb sales agent.
     whatsappGCC: '966572771928',
     // Egypt number. Leave '' to hide the Egypt WhatsApp button and route everyone to the GCC number.
-    whatsappEG: ''
+    whatsappEG: '201144988882'
   };
   /* =============================================== */
 
@@ -21,7 +21,7 @@
     'ar': {
       title: 'خطوة واحدة تفصلك عن مكالمتك المجانية',
       sub: 'أسئلة سريعة نراجع بها متجرك قبل المكالمة، حتى تكون الدقائق الثلاثون مفيدة لك.',
-      close: 'إغلاق الاستبيان', prev: 'السابق', next: 'التالي', submit: 'أرسل وانتقل لحجز الموعد', sending: 'جارٍ الإرسال...',
+      close: 'إغلاق الاستبيان', prev: 'السابق', next: 'التالي', submit: 'أرسل وانتقل لحجز الموعد', sending: 'جارٍ الإرسال…',
       count: function(i, n){ return 'السؤال ' + i + ' من ' + n; }, lastStep: 'الخطوة الأخيرة: احجز موعدك',
       q: {
         business: 'ما الذي يصف نشاطك بدقة؟', country: 'في أي دولة تبيع بشكل أساسي؟', sales: 'كم تبلغ مبيعاتك الشهرية تقريبًا؟',
@@ -75,7 +75,7 @@
     'ar-eg': {
       title: 'خطوة واحدة وتحجز مكالمتك المجانية',
       sub: 'كام سؤال سريع بنراجع بيهم متجرك قبل المكالمة، عشان الـ 30 دقيقة تفرق معاك فعلًا.',
-      close: 'اقفل الاستبيان', prev: 'اللي قبله', next: 'التالي', submit: 'ابعت واحجز ميعادك', sending: 'بنبعت...',
+      close: 'اقفل الاستبيان', prev: 'اللي قبله', next: 'التالي', submit: 'ابعت واحجز ميعادك', sending: 'بنبعت…',
       count: function(i, n){ return 'سؤال ' + i + ' من ' + n; }, lastStep: 'آخر خطوة: احجز ميعادك',
       q: {
         business: 'إيه أكتر حاجة بتوصف نشاطك؟', country: 'بتبيع أساسًا في أنهي دولة؟', sales: 'مبيعاتك الشهرية حوالي كام؟',
@@ -129,7 +129,7 @@
     'en': {
       title: "You're one step from your free strategy call",
       sub: 'A few quick questions so we can review your store before we talk and make the 30 minutes count.',
-      close: 'Close the survey', prev: 'Back', next: 'Next', submit: 'Submit and book my call', sending: 'Sending...',
+      close: 'Close the survey', prev: 'Back', next: 'Next', submit: 'Submit and book my call', sending: 'Sending…',
       count: function(i, n){ return 'Question ' + i + ' of ' + n; }, lastStep: 'Last step: book your call',
       q: {
         business: 'What best describes your business?', country: 'Which country do you mainly sell in?', sales: 'Roughly what are your monthly sales?',
