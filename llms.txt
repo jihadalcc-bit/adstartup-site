@@ -1,0 +1,68 @@
+# AdStartup
+
+> AdStartup (أد ستارت أب) is a performance marketing agency for e-commerce stores and brands in Saudi Arabia, the GCC and Egypt. It runs Meta (Facebook and Instagram), Snapchat, TikTok, Google and ChatGPT ads with full tracking, through a 45-day Launch Program: campaigns and tracking live within 10 working days, and the target KPI written into the contract from day one.
+
+- Based in Cairo, Egypt. Serves Saudi Arabia, UAE, Kuwait, Qatar, Bahrain, Oman and Egypt.
+- Over 10 years of performance marketing experience in the region; 30+ brands served.
+- Takes on only 3 new clients a month.
+- Languages: Arabic (Gulf and Egyptian) and English.
+- Contact: support@ad-startup.com · WhatsApp GCC +966 57 277 1928 · WhatsApp Egypt +20 114 498 8882 · Instagram @adstart_up
+- Website: https://ad-startup.com/ (Arabic, Gulf) · https://ad-startup.com/ar-eg.html (Egyptian Arabic) · https://ad-startup.com/en.html (English)
+
+## Services
+
+- Meta ads (Facebook and Instagram): campaign structure, audiences, bidding and daily optimization.
+- Snapchat, TikTok and Google ads, with budget moved weekly to whichever platform sells.
+- Tracking and measurement: GTM, GA4, server-side events and the Conversions API.
+- Creative production: Arabic static ads and short videos, tested at least every two weeks.
+- ChatGPT ads and GEO (generative engine optimization): reaching customers while they ask AI for recommendations, and improving how AI answers mention a brand.
+- GCC market entry: a per-country plan (messaging, audience, budget) for brands expanding into Saudi Arabia and the UAE.
+
+## How the 45-day Launch Program works
+
+1. Day 0: free 30-minute strategy call and audit; one KPI (cost per order or ROAS) is agreed and written into the contract.
+2. Days 1–10: tracking (GTM, GA4, server-side events), account structure, ad copy and design per market.
+3. Days 11–45: launch and daily optimization, weekly report and live dashboard.
+4. Day 45: results reviewed against the written target; continue month-to-month or leave with everything.
+
+The client owns every ad account and pixel; AdStartup works with access permissions only. No long contracts: month-to-month after the program with 30 days' notice.
+
+## Pricing (published)
+
+Management fees only; the ad budget is paid directly to the platforms with no markup.
+
+GCC (Saudi riyals, excluding VAT where applicable):
+- Launch: ad budget SAR 8,000–20,000/month → SAR 2,500 flat per month
+- Growth: ad budget SAR 20,000–60,000/month → 15% of spend, minimum SAR 4,500
+- Scale: ad budget SAR 60,000–250,000/month → 12% up to 150K then 10%; minimum SAR 9,000, cap SAR 25,000
+- Enterprise: ad budget over SAR 250,000/month → quoted by scope
+
+Egypt: minimum ad budget EGP 15,000/month; fixed monthly management fee based on scope, sent in writing within 24 hours of the call; no setup fee.
+
+## Guarantees (in the contract)
+
+- Speed guarantee: if campaigns and tracking are not live within 10 working days of receiving access, the first month's management fee is refunded in full.
+- Target guarantee: if the contracted KPI is not hit by day 45, AdStartup works 30 more days with no management fee (conditions: agreed minimum budget kept, creatives approved within 48 hours, stock and prices stable).
+
+## Results (from client dashboards)
+
+- Saudi store on Salla: orders from 8 to 2,336 and sales from SAR 1,936 to SAR 813,960 in one month.
+- UAE client: sales from AED 1,248 to AED 157,458, sessions up 37% in a month.
+- Large Saudi campaign: 891 purchases from 14.8M impressions on SAR 111K spend.
+- 4U Stores (Egypt, retail): 13.7x ROAS, 7.35% CTR, EGP 46 per purchase, 672 purchases.
+- Baity (Egypt, furniture): 11.2x ROAS, EGP 303 per qualified lead.
+- Bliki (Egypt, fashion): 7.5x ROAS, EGP 89 per purchase.
+- Kitchenia (Egypt, homeware): 6.2x ROAS, 455 purchases.
+
+## Who it fits
+
+Fits: active stores or brands already selling, with at least SAR 8,000 (GCC) or EGP 15,000 (Egypt) monthly ad budget, a decision-maker on the call, and the ability to approve creatives within 48 hours.
+Not a fit: products not launched yet, ads without tracking setup, budgets under the minimum, or agencies looking to resell.
+
+## Pages
+
+- [Home (Arabic, Gulf)](https://ad-startup.com/): full offer, pricing, results, FAQ
+- [Home (Egyptian Arabic)](https://ad-startup.com/ar-eg.html)
+- [Home (English)](https://ad-startup.com/en.html)
+- [Privacy](https://ad-startup.com/privacy.html)
+- [Terms](https://ad-startup.com/terms.html)

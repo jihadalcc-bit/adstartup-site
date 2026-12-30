@@ -1,4 +1,30 @@
+# Search engines and AI assistants are welcome to read and cite this site.
 User-agent: *
+Allow: /
+
+# ChatGPT search results and links (OpenAI)
+User-agent: OAI-SearchBot
+Allow: /
+
+# ChatGPT fetching a page when a user asks about it (OpenAI)
+User-agent: ChatGPT-User
+Allow: /
+
+# OpenAI model training
+User-agent: GPTBot
+Allow: /
+
+# Bing powers part of ChatGPT search, keep it open
+User-agent: Bingbot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://ad-startup.com/sitemap.xml
