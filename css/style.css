@@ -1,10 +1,11 @@
 /* AdStartup — shared stylesheet (RTL / Arabic) */
 :root{
   --red:#E8271E;--redd:#C01E16;--redl:rgba(232,39,30,.08);
-  --blk:#0D0D0D;--wht:#fff;--gray:#f6f5f3;--muted:#888;--border:#e8e8e8;
+  --blk:#0D0D0D;--wht:#fff;--gray:#f6f5f3;--muted:#6b6b6b;--border:#e8e8e8;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{font-family:'Tajawal',sans-serif;background:#fff;color:var(--blk);overflow-x:hidden;text-align:right}
 h1,h2,h3,.brand,.logo-item{font-family:'Cairo',sans-serif}
 a{text-decoration:none;color:inherit}
@@ -183,7 +184,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.95);backdrop-
 .cta .sh-title,.cta .sh-sub{position:relative;z-index:1}
 .cta-btn{position:relative;z-index:1;display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-family:'Cairo',sans-serif;font-size:15px;font-weight:700;padding:16px 34px;border-radius:100px;margin-top:30px;transition:background .18s,transform .15s,box-shadow .2s;cursor:pointer;border:none}
 .cta-btn:hover{background:var(--redd);transform:translateY(-2px);box-shadow:0 10px 32px rgba(232,39,30,.3)}
-.cta-note{position:relative;z-index:1;font-size:11.5px;color:#bbb;margin-top:14px}
+.cta-note{position:relative;z-index:1;font-size:11.5px;color:#767676;margin-top:14px}
 
 /* ── FLOATING CONTACT BUTTONS ── */
 .wa-float{position:fixed;bottom:22px;left:22px;z-index:200;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(37,211,102,.45);transition:transform .15s}
@@ -265,7 +266,7 @@ footer{background:#fff;border-top:1px solid var(--border);padding:48px 6vw 26px}
 .contact-form-wrap{background:var(--gray);border-radius:20px;padding:46px 34px;box-shadow:0 12px 44px rgba(0,0,0,.07);text-align:center;display:flex;flex-direction:column;align-items:center;min-height:380px;justify-content:center}
 
 .clients-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:48px}
-.cl-card{border:1px solid var(--border);border-radius:14px;padding:20px;text-align:center;transition:all .18s}
+.cl-card{border:1px solid var(--border);border-radius:14px;padding:20px;text-align:center;transition:border-color .18s,background-color .18s}
 .cl-card:hover{border-color:var(--red);background:rgba(232,39,30,.02)}
 .cl-name{font-family:'Cairo',sans-serif;font-size:15px;font-weight:700;margin-bottom:6px;direction:ltr}
 .cl-cat{font-size:11.5px;color:var(--muted);font-weight:600}
@@ -287,7 +288,7 @@ footer{background:#fff;border-top:1px solid var(--border);padding:48px 6vw 26px}
 .lform-field{margin-bottom:12px;text-align:right}
 .lform label{display:block;font-size:12.5px;font-weight:600;color:#555;margin-bottom:6px}
 .lform input,.lform select,.lform textarea{width:100%;border:1.5px solid var(--border);border-radius:10px;padding:12px 14px;font-family:'Tajawal',sans-serif;font-size:14px;color:var(--blk);background:#fff;text-align:right}
-.lform input:focus,.lform select:focus,.lform textarea:focus{outline:none;border-color:var(--red)}
+.lform input:focus-visible,.lform select:focus-visible,.lform textarea:focus-visible{outline:3px solid rgba(232,39,30,.35);outline-offset:2px;border-color:var(--red)}
 .lform textarea{resize:vertical;min-height:80px}
 .lform-submit{width:100%;justify-content:center;margin-top:6px}
 @media(max-width:600px){.lform-row{grid-template-columns:1fr}}

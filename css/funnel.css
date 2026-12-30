@@ -81,7 +81,7 @@ h2.sh-title{font-family:'Cairo',sans-serif}
 .sv-field{margin-bottom:14px}
 .sv-field label{display:block;font-size:13.5px;font-weight:700;margin-bottom:6px}
 .sv-field input[type=text],.sv-field input[type=email],.sv-field input[type=tel],.sv-field input[type=url]{width:100%;font-family:'Tajawal',sans-serif;font-size:15px;padding:13px 14px;border:1.5px solid var(--border);border-radius:12px;background:#fff;color:#111}
-.sv-field input:focus,.sv-opt:focus-visible,.sv-next:focus-visible,.sv-prev:focus-visible,.sv-close:focus-visible{outline:3px solid rgba(232,39,30,.35);outline-offset:2px;border-color:var(--red)}
+.sv-field input:focus-visible,.sv-opt:focus-visible,.sv-next:focus-visible,.sv-prev:focus-visible,.sv-close:focus-visible{outline:3px solid rgba(232,39,30,.35);outline-offset:2px;border-color:var(--red)}
 .sv-field input[dir=ltr]{text-align:left}
 .sv-check{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.8;color:#444;margin-top:6px;cursor:pointer}
 .sv-check input{margin-top:6px;width:18px;height:18px;accent-color:var(--red);flex-shrink:0}
@@ -180,7 +180,7 @@ html[data-market="gcc"] [data-m="eg"],html[data-market="eg"] [data-m="gcc"]{disp
 
 /* logos */
 .logos-band{padding:36px 6vw 20px;border-bottom:1px solid var(--border);text-align:center}
-.logos-label{font-size:12px;letter-spacing:.04em;color:#999;font-weight:700;margin-bottom:10px}
+.logos-label{font-size:12px;letter-spacing:.04em;color:#6b6b6b;font-weight:700;margin-bottom:10px}
 .logos-imgs{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:1100px;margin:0 auto}
 .logos-imgs img{width:100%;height:auto;filter:grayscale(1);opacity:.8;transition:filter .2s,opacity .2s}
 .logos-imgs img:hover{filter:none;opacity:1}
@@ -208,7 +208,7 @@ html[data-market="gcc"] [data-m="eg"],html[data-market="eg"] [data-m="gcc"]{disp
 .sc-ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .sc-ctas .cta-btn{margin-top:18px}
 .sc-wa{margin-top:18px}
-.sc-retake{margin-top:14px;background:none;border:none;color:#888;font-family:inherit;font-size:13px;text-decoration:underline;cursor:pointer}
+.sc-retake{margin-top:14px;background:none;border:none;color:#6b6b6b;font-family:inherit;font-size:13px;text-decoration:underline;cursor:pointer}
 
 /* program / services / cases */
 .sh-inner{margin-top:56px;margin-bottom:24px}
@@ -295,3 +295,55 @@ html[data-market="eg"] .wa-fab-gcc{order:1}
   .nav-logo-text{display:none}
 }
 @media (prefers-reduced-motion:reduce){.sticky-cta,.wa-stack,.wa-fab{transition:none}}
+
+/* ===== Design-kit pass (Vercel Web Interface Guidelines + Impeccable/Taste audit) ===== */
+/* global focus ring for anything keyboard-reachable */
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid rgba(232,39,30,.4);outline-offset:2px;border-radius:6px}
+/* tap behaviour */
+a,button,input,label{touch-action:manipulation;-webkit-tap-highlight-color:rgba(232,39,30,.12)}
+/* headings without widows, paragraphs without orphans */
+h1,h2,h3,.sv-q,.scq-q{text-wrap:balance}
+p,li,.sc-lede{text-wrap:pretty}
+/* numbers line up */
+.sc-pricing,.stat-n,.case-m dd,.sc-case-n,.case-roas,.sc-gauge-n,.hps-n,.hpr-v,.hps-s b{font-variant-numeric:tabular-nums}
+/* survey sheet: no scroll chaining to the page behind */
+.sv-panel{overscroll-behavior:contain}
+/* small text links get a 24px+ hit area */
+.urgency-bar a,.hero-secondary,.ff nav a,.sc-retake{display:inline-block;padding-block:6px;margin-block:-6px}
+.ff nav a{padding-inline:4px}
+/* ISO country badges (replace flag emoji, which show as letters on Windows) */
+.mk-flag{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:34px;height:24px;border:1px solid var(--border);border-radius:6px;font:800 11px/1 'Cairo',system-ui,sans-serif;letter-spacing:.04em;color:var(--blk);background:var(--gray);direction:ltr}
+.wa-flag{font:800 9px/1 system-ui,sans-serif;color:#128C4A;padding:3px 4px;border-radius:6px;border:1px solid #d7f3e3;letter-spacing:.03em}
+/* hero: real proof in the empty half of the desktop fold */
+.hero-proof{display:none}
+@media (min-width:1080px){
+  .sc-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);column-gap:56px;align-items:center}
+  .sc-hero-inner{max-width:760px}
+  .sc-hero .sc-promises{grid-column:1/-1}
+  .hero-proof{display:flex;margin:0}
+  .hero-proof-stat{flex-direction:column;gap:6px;padding:34px 36px;border-radius:22px;background:var(--blk);color:#fff;position:relative;overflow:hidden;transition:transform .15s}
+  .hero-proof-stat::before{content:"";position:absolute;inset:-40% -30% auto auto;width:70%;aspect-ratio:1;background:radial-gradient(circle,rgba(232,39,30,.28),transparent 65%);pointer-events:none}
+  .hero-proof-stat:hover{transform:translateY(-2px)}
+  .hps-k{font-size:12.5px;font-weight:700;letter-spacing:.02em;color:#ff6a62;margin-bottom:6px}
+  .hps-n{font:900 76px/1 'Cairo',sans-serif;color:#fff;direction:ltr;text-align:right;display:flex;align-items:baseline;gap:10px;justify-content:flex-end}
+  .hps-n small{order:-1;font:700 20px/1 'Cairo',sans-serif;color:#bdbdbd}
+  html[dir="ltr"] .hps-n{justify-content:flex-start}
+  .hps-l{font-size:14.5px;color:#cfcfcf;line-height:1.7}
+  .hps-bars{display:flex;align-items:flex-end;gap:14px;height:92px;margin:18px 0 4px;padding-bottom:22px;border-bottom:1px solid #2c2c2c}
+  .hpb{position:relative;flex:1;height:100%;display:flex;align-items:flex-end}
+  .hpb i{display:block;width:100%;height:max(var(--h),4px);border-radius:8px 8px 3px 3px;background:#3a3a3a}
+  .hpb-on i{background:linear-gradient(180deg,#ff6a62,var(--red))}
+  .hpb em{position:absolute;bottom:-20px;inset-inline-start:0;font-style:normal;font-size:12px;color:#9a9a9a}
+  .hps-rows{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+  .hpr{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:14px;color:#bdbdbd}
+  .hpr-v{direction:ltr;display:flex;align-items:baseline;gap:8px}
+  .hpr-b{color:#8a8a8a;text-decoration:line-through;text-decoration-color:#555}
+  .hpr-arr{color:#ff6a62}
+  .hpr-a{font:800 18px/1 'Cairo',sans-serif;color:#fff}
+  .hps-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px;padding-top:18px;border-top:1px solid #2c2c2c}
+  .hps-s{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:#9a9a9a}
+  .hps-s b{font:800 20px/1.1 'Cairo',sans-serif;color:#fff;direction:ltr;text-align:start}
+  html[dir="rtl"] .hps-s b{text-align:right}
+  .hps-more{font-size:13.5px;font-weight:700;color:#ff6a62;margin-top:14px;text-decoration:underline;text-underline-offset:4px}
+}
+@media (prefers-reduced-motion:reduce){.hero-proof-stat{transition:none}}
